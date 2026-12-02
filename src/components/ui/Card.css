@@ -1,0 +1,17 @@
+.ui-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition:
+    background-color var(--transition-theme),
+    border-color var(--transition-base),
+    box-shadow var(--transition-base),
+    transform var(--transition-base);
+  position: relative;
+}
+
+.ui-card--interactive:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-md), 0 8px 24px rgba(37, 99, 235, 0.08);
+}
